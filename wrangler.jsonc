@@ -1,0 +1,17 @@
+{
+  // اسم الـ Worker على Cloudflare (يمكن تغييره)
+  "name": "glora-academy",
+  "main": "worker.js",
+  "compatibility_date": "2025-11-15",
+  "observability": {
+    "enabled": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "glora-academy-db",
+      // استبدل هذا بمعرّف قاعدة البيانات من Cloudflare D1
+      "database_id": "PUT_YOUR_D1_DATABASE_ID_HERE"
+    }
+  ]
+}
